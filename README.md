@@ -9,9 +9,9 @@ The audit revealed several high-impact security vulnerabilities indicating a cri
 | :--- | :--- | :--- | :--- |
 | **V-01** | Privilege Escalation via Cookie Manipulation |🔴 Critical | CWE-565  |
 | **V-02** | Payment Bypass via Parameter Tampering  |🔴 Critical  | CWE-472|
-| **V-03** | Use of Hard-coded Credentials in Source Code 🔴 Critical CWE-798  |
-| **V-04** | Stored Cross-Site Scripting (XSS) in Messaging 🟠 High CWE-79|
-| **V-05** | Insecure Direct Object Reference (IDOR) in Inbox🟠 High CWE-639|
+| **V-03** | Use of Hard-coded Credentials in Source Code |🔴 Critical |CWE-798  |
+| **V-04** | Stored Cross-Site Scripting (XSS) in Messaging |🟠 High | CWE-79|
+| **V-05** | Insecure Direct Object Reference (IDOR) in Inbox |🟠 High | CWE-639|
 | **V-06** | Sensitive Information Disclosure (Verbose Error Handling) | 🟡 Medium | CWE-209 |
 
 ---
